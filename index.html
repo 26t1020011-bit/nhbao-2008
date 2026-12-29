@@ -1,0 +1,987 @@
+<!DOCTYPE html><html lang="vi" class="dark scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zinzu — Tinh Hoa Ẩm Thực 5 Sao</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="207e7b0edec6de0e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#D4AF37',
+        'on-primary': '#241A00',
+        'primary-container': '#3C2F00',
+        'on-primary-container': '#FFE088',
+        'secondary': '#BEAA74',
+        'on-secondary': '#241A00',
+        'surface-dim': '#080808',
+        'surface': '#0E0E0E',
+        'surface-container-low': '#131313',
+        'surface-container': '#171717',
+        'surface-container-high': '#222222',
+        'on-surface': '#FAF8F5',
+        'on-surface-variant': '#CDC6B9',
+        'outline': '#7C766B',
+        'outline-variant': '#343027',
+        'success': '#6FCF97',
+        'on-success': '#072613',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '1.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '200ms',
+        'surface-enter': '300ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- STICKY FROSTED GLASS HEADER -->
+    <header class="sticky top-0 z-40 bg-surface/85 backdrop-blur-md border-b border-primary">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl h-20 flex items-center justify-between gap-gutter-md">
+        <!-- 5-Star Wordless Logo -->
+        <a href="#trang-chu" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary rounded-sm" aria-label="Trang chủ L&#39;Étoile Noire">
+          <img src="../assets/images/logo-nhahang.webp" alt="Logo 5 sao L&#39;Étoile Noire" class="h-12 w-12 object-contain logo-gold-filter" data-stitch-original-src="247ed9575bcbc797===../../uploads/image-a56a95.png">
+        </a>
+
+        <!-- 5 Main Navigation Links -->
+        <nav aria-label="Điều hướng chính" class="hidden lg:flex items-center gap-gutter-xl">
+          <a href="#trang-chu" class="text-label-lg font-body uppercase text-primary hover:text-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Trang chủ</span>
+          </a>
+          <a href="#gioi-thieu" class="text-label-lg font-body uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Giới thiệu</span>
+          </a>
+          <a href="#thuc-don" class="text-label-lg font-body uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Thực đơn</span>
+          </a>
+          <a href="#hang-phong" class="text-label-lg font-body uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Phòng VIP</span>
+          </a>
+          <a href="#dat-ban" class="text-label-lg font-body uppercase text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Đặt bàn</span>
+          </a>
+        </nav>
+
+        <!-- Search & Cart Utility Actions -->
+        <div class="flex items-center gap-gutter-sm">
+          <a href="#thuc-don" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Tìm kiếm món ăn" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-outline-variant text-on-surface hover:border-primary hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </a>
+
+          <a href="#dat-ban" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" aria-label="Giỏ món ăn chọn trước" class="inline-flex items-center gap-gutter-sm bg-surface-container border border-outline-variant text-on-surface px-gutter-md py-2 rounded-full hover:border-primary hover:text-primary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">shopping_bag</span>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary tabular-nums">0</span>
+            <span class="hidden sm:inline text-on-surface-variant">|</span>
+            <span data-design-text-token="mono-md" class="hidden sm:inline font-mono text-mono-md text-on-surface tabular-nums">0đ</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- SECTION 01: ASYMMETRIC HERO -->
+      <section id="trang-chu" class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-section">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <!-- Left Copy Column -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-8 h-px bg-primary inline-block"></span>
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary tracking-widest">01 / Chuẩn mực 5 sao</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-on-surface text-balance">
+              TINH HOA ẨM THỰC &amp; KHÔNG GIAN THƯỢNG LƯU
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant max-w-prose text-pretty">
+              Trải nghiệm nghệ thuật ẩm thực đương đại trong ánh nến huyền bí. Từ thăn bò Wagyu A5 hảo hạng đến hệ thống phòng tiệc Presidential riêng tư bậc nhất Sài Gòn.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <a href="#thuc-don" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-3.5 rounded-sm uppercase tracking-widest hover:bg-secondary transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Khám phá menu</span>
+              </a>
+              <a href="#dat-ban" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-transparent border border-primary text-primary px-gutter-lg py-3.5 rounded-sm uppercase tracking-widest hover:bg-primary-container transition-colors duration-state-change">
+                <span data-design-text-token="label-lg" class="font-body text-label-lg">Đặt bàn / Phòng</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual Column + 360° Rotating Seal -->
+          <div class="lg:col-span-5 relative">
+            <div class="relative border border-outline-variant rounded-sm overflow-hidden bg-surface-container">
+              <img src="../assets/images/main-food.jpg" alt="Nghệ thuật ẩm thực thượng lưu L&#39;Étoile Noire" class="w-full aspect-[3/4] object-cover" data-stitch-original-src="224bd358e63f07a3===../../images/hero_fine_dining.jpg">
+            </div>
+
+            <!-- 360° Rotating Circular Seal -->
+            <div class="hidden sm:flex items-center justify-center w-28 h-28 rounded-full bg-surface border border-primary absolute -bottom-6 -left-6 z-10">
+              <svg viewBox="0 0 120 120" class="w-24 h-24 animate-seal-spin" aria-hidden="true">
+                <defs>
+                  <path id="sealCircle" d="M 60, 60 m -42, 0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0"></path>
+                </defs>
+                <text fill="#D4AF37" font-size="9.5" font-weight="600" letter-spacing="2.4">
+                  <textPath href="#sealCircle">✦ 5-STAR FINE DINING ✦ AVANT-GARDE LUXURY </textPath>
+                </text>
+              </svg>
+              <span class="material-symbols-outlined text-primary absolute" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">star</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MARQUEE STRIP -->
+      <div class="border-y border-primary/25 bg-surface-dim py-4 overflow-hidden select-none" aria-hidden="true">
+        <div class="animate-marquee gap-gutter-xl text-primary font-body text-label-lg uppercase tracking-widest">
+          <span>✦ FINE DINING ✦ DI SẢN &amp; TRUYỀN THỐNG ✦ STANDARD – VIP – VVIP ✦ 5-STAR ✦</span>
+          <span>✦ FINE DINING ✦ DI SẢN &amp; TRUYỀN THỐNG ✦ STANDARD – VIP – VVIP ✦ 5-STAR ✦</span>
+        </div>
+      </div>
+
+      <!-- SECTION 02: HERITAGE & TRADITION -->
+      <section id="gioi-thieu" class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-section">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-xl">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary tracking-widest">02 / Di sản &amp; câu chuyện (Giới thiệu &amp; truyền thống)</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Hành Trình Kiến Tạo Chuẩn Mực 5 Sao
+          </h2>
+        </div>
+
+        <!-- 2-Column Heritage Story + Chef Image with 3 Highlighted Stats -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center mb-gutter-xl">
+          <div class="lg:col-span-5 bg-surface-container border border-primary/25 rounded-sm p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary">Triết Lý Ẩm Thực &amp; Tinh Thần Hiếu Khách</h3>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface text-pretty">
+              Khởi nguồn từ năm 2011, Zinzu là giao điểm giữa kỹ thuật chế biến Pháp cổ điển và tinh thần hiếu khách Á Đông tinh tế.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Mỗi thực đơn theo mùa là một bản giao hưởng hương vị được tuyển chọn khắt khe, phục vụ trong không gian ánh nến riêng tư chuẩn mực 5 sao.
+            </p>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <div class="border border-primary/25 rounded-sm overflow-hidden bg-surface-container">
+              <img src="../assets/images/daubep.jpg" alt="Bếp trưởng và không gian di sản L&#39;Étoile Noire" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="1236753660eabe1c===../../images/heritage_chef.jpg">
+            </div>
+            <!-- 3 Highlighted Stats -->
+            <div class="grid grid-cols-3 gap-gutter-md bg-surface-container border border-primary/25 rounded-sm p-gutter-md text-center">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">15+ Năm</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Di sản ẩm thực</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs border-x border-primary/25 px-gutter-sm">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">5 Sao</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Chuẩn mực quốc tế</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="headline-md" class="font-headline text-headline-md text-primary tabular-nums">50.000+</span>
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Thực khách thượng lưu</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Milestone History Timeline -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md mb-gutter-xl">
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">2011</span>
+            <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Khởi nguồn</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Ra mắt nhà hàng Fine Dining đầu tiên tại Đồng Khởi.</p>
+          </div>
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">2016</span>
+            <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Chuẩn 5 Sao</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Đạt chứng nhận dịch vụ và hầm rượu vang 5 sao.</p>
+          </div>
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">2021</span>
+            <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Hệ thống VIP</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Mở rộng tổ hợp phòng Private Suite &amp; Presidential VVIP.</p>
+          </div>
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary">2026</span>
+            <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Di sản</h4>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Biểu tượng ẩm thực Avant-Garde Dark Luxury hàng đầu.</p>
+          </div>
+        </div>
+
+        <!-- 3 Core Value Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-lg flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">eco</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Nguyên liệu tuyển chọn</h4>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Wagyu A5 Miyazaki, tôm hùm Alaska và nấm Truffle đen nhập khẩu trực tiếp mỗi ngày.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-lg flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">skillet</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Bí quyết gia truyền</h4>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Nước sốt ninh chậm 48 giờ và kỹ thuật cân bằng gia vị độc bản của bếp trưởng.</p>
+            </div>
+          </div>
+          <div class="bg-surface-container border border-primary/25 rounded-sm p-gutter-lg flex items-start gap-gutter-md">
+            <span class="material-symbols-outlined text-primary text-headline-md shrink-0" aria-hidden="true">room_service</span>
+            <div class="flex flex-col gap-gutter-xs">
+              <h4 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface">Phục vụ tận tâm</h4>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Đội ngũ quản gia và Sommelier riêng tư, tinh tế trong từng khoảnh khắc.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 03: MENU & STAR RATINGS -->
+      <section id="thuc-don" class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl py-section border-t border-primary/25">
+        <input type="radio" name="menu-cat" id="filter-all" class="sr-only" checked>
+        <input type="radio" name="menu-cat" id="filter-khai-vi" class="sr-only">
+        <input type="radio" name="menu-cat" id="filter-mon-chinh" class="sr-only">
+        <input type="radio" name="menu-cat" id="filter-trang-mieng" class="sr-only">
+        <input type="radio" name="menu-cat" id="filter-ruou" class="sr-only">
+
+        <div class="menu-header-bar flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary tracking-widest">03 / Thực đơn nổi bật &amp; bán chạy</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+              Tuyệt Tác Bếp Trưởng
+            </h2>
+          </div>
+
+          <!-- Pure CSS Category Filter Labels -->
+          <div id="menu-filters" class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Lọc danh mục món ăn">
+            <label for="filter-all" class="cursor-pointer bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary px-gutter-md py-2 rounded-sm text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Tất cả</span>
+            </label>
+            <label for="filter-khai-vi" class="cursor-pointer bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary px-gutter-md py-2 rounded-sm text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Khai vị</span>
+            </label>
+            <label for="filter-mon-chinh" class="cursor-pointer bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary px-gutter-md py-2 rounded-sm text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Món chính</span>
+            </label>
+            <label for="filter-trang-mieng" class="cursor-pointer bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary px-gutter-md py-2 rounded-sm text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Tráng miệng</span>
+            </label>
+            <label for="filter-ruou" class="cursor-pointer bg-surface-container border border-outline-variant text-on-surface-variant hover:border-primary hover:text-primary px-gutter-md py-2 rounded-sm text-label-sm uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Rượu</span>
+            </label>
+          </div>
+        </div>
+
+        <!-- Static Dish Grid -->
+        <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+          <!-- Dish 1: Thăn bò Wagyu A5 -->
+          <article data-category="mon-chinh" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full hover:border-primary transition-colors duration-state-change">
+            <div>
+              <div class="relative overflow-hidden">
+                <img src="../assets/images/thitbo.jpg" alt="Thăn bò Wagyu A5" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="cbf232fe06031530===../../images/dish_wagyu_a5.jpg">
+                <span class="absolute top-3 left-3 bg-surface-dim/90 border border-primary text-primary px-2.5 py-1 rounded-sm text-label-sm uppercase tracking-wider">BÁN CHẠY #1</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-on-surface">Thăn bò Wagyu A5</h3>
+                <div class="flex items-center gap-gutter-sm text-body-md">
+                  <span class="text-primary" aria-label="5 trên 5 sao">★★★★★</span>
+                  <span class="font-mono text-on-surface tabular-nums">5.0</span>
+                  <span class="text-on-surface-variant tabular-nums">(128)</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Thăn nội bò Miyazaki Wagyu A5, bơ Pháp Échiré, nấm Truffle đen Périgord.</p>
+                <p class="font-mono text-title-lg text-primary tabular-nums pt-gutter-xs">2.850.000đ</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="#lien-he" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors">Đánh giá (128)</a>
+              <a href="#dat-ban" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm text-label-lg uppercase hover:bg-secondary transition-colors">+ Đặt món</a>
+            </footer>
+          </article>
+
+          <!-- Dish 2: Tôm hùm sốt Truffle -->
+          <article data-category="mon-chinh" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full hover:border-primary transition-colors duration-state-change">
+            <div>
+              <div class="relative overflow-hidden">
+                <img src="../assets/images/tomhum.jpg" alt="Tôm hùm sốt Truffle" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="121915c3309bf1ec===../../images/dish_lobster_truffle.jpg">
+                <span class="absolute top-3 left-3 bg-surface-dim/90 border border-primary text-primary px-2.5 py-1 rounded-sm text-label-sm uppercase tracking-wider">CHEF&#39;S PICK</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-on-surface">Tôm hùm sốt Truffle</h3>
+                <div class="flex items-center gap-gutter-sm text-body-md">
+                  <span class="text-primary" aria-label="4.9 trên 5 sao">★★★★★</span>
+                  <span class="font-mono text-on-surface tabular-nums">4.9</span>
+                  <span class="text-on-surface-variant tabular-nums">(94)</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Tôm hùm Alaska sống, nấm Truffle đen bào lát, sốt Champagne nhụy hoa nghệ tây.</p>
+                <p class="font-mono text-title-lg text-primary tabular-nums pt-gutter-xs">2.100.000đ</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="#lien-he" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors">Đánh giá (94)</a>
+              <a href="#dat-ban" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm text-label-lg uppercase hover:bg-secondary transition-colors">+ Đặt món</a>
+            </footer>
+          </article>
+
+          <!-- Dish 3: Gan ngỗng áp chảo -->
+          <article data-category="khai-vi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full hover:border-primary transition-colors duration-state-change">
+            <div>
+              <div class="relative overflow-hidden">
+                <img src="../assets/images/ganngong.jpg" alt="Gan ngỗng áp chảo" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="6223090bd09f4ef7===../../images/dish_foie_gras.jpg">
+                <span class="absolute top-3 left-3 bg-surface-dim/90 border border-primary text-primary px-2.5 py-1 rounded-sm text-label-sm uppercase tracking-wider">SIGNATURE</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-on-surface">Gan ngỗng áp chảo</h3>
+                <div class="flex items-center gap-gutter-sm text-body-md">
+                  <span class="text-primary" aria-label="4.8 trên 5 sao">★★★★★</span>
+                  <span class="font-mono text-on-surface tabular-nums">4.8</span>
+                  <span class="text-on-surface-variant tabular-nums">(62)</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Gan ngỗng béo Pháp Rougié, sung Mỹ caramel hóa, Brioche nướng bơ &amp; lá vàng 24K.</p>
+                <p class="font-mono text-title-lg text-primary tabular-nums pt-gutter-xs">950.000đ</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="#lien-he" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors">Đánh giá (62)</a>
+              <a href="#dat-ban" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm text-label-lg uppercase hover:bg-secondary transition-colors">+ Đặt món</a>
+            </footer>
+          </article>
+
+          <!-- Dish 4: Sò điệp Hokkaido áp chảo -->
+          <article data-category="khai-vi" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full hover:border-primary transition-colors duration-state-change">
+            <div>
+              <div class="relative overflow-hidden">
+                <img src="../assets/images/sodiep.jpg" alt="Sò điệp Hokkaido áp chảo" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="bd8c749f6727e14a===../../images/dish_scallops.jpg">
+                <span class="absolute top-3 left-3 bg-surface-dim/90 border border-primary text-primary px-2.5 py-1 rounded-sm text-label-sm uppercase tracking-wider">MỚI</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-on-surface">Sò điệp Hokkaido áp chảo</h3>
+                <div class="flex items-center gap-gutter-sm text-body-md">
+                  <span class="text-primary" aria-label="4.9 trên 5 sao">★★★★★</span>
+                  <span class="font-mono text-on-surface tabular-nums">4.9</span>
+                  <span class="text-on-surface-variant tabular-nums">(41)</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Sò điệp Nhật Bản cỡ đại, trứng cá tầm Oscietra, súp lơ trắng nghiền mịn.</p>
+                <p class="font-mono text-title-lg text-primary tabular-nums pt-gutter-xs">780.000đ</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="#lien-he" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors">Đánh giá (41)</a>
+              <a href="#dat-ban" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm text-label-lg uppercase hover:bg-secondary transition-colors">+ Đặt món</a>
+            </footer>
+          </article>
+
+          <!-- Dish 5: Chocolate Valrhona Lá Vàng -->
+          <article data-category="trang-mieng" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full hover:border-primary transition-colors duration-state-change">
+            <div>
+              <div class="relative overflow-hidden">
+                <img src="../assets/images/chocolate.jpg" alt="Chocolate Valrhona Lá Vàng" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="cc0349f1788705ed===../../images/dish_chocolate_gold.jpg">
+                <span class="absolute top-3 left-3 bg-surface-dim/90 border border-primary text-primary px-2.5 py-1 rounded-sm text-label-sm uppercase tracking-wider">SIGNATURE</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-on-surface">Chocolate Valrhona Lá Vàng</h3>
+                <div class="flex items-center gap-gutter-sm text-body-md">
+                  <span class="text-primary" aria-label="4.9 trên 5 sao">★★★★★</span>
+                  <span class="font-mono text-on-surface tabular-nums">4.9</span>
+                  <span class="text-on-surface-variant tabular-nums">(53)</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Sô-cô-la đen Valrhona Guanaja 70%, hạt phỉ rang giòn &amp; lá vàng 24K.</p>
+                <p class="font-mono text-title-lg text-primary tabular-nums pt-gutter-xs">480.000đ</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="#lien-he" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors">Đánh giá (53)</a>
+              <a href="#dat-ban" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm text-label-lg uppercase hover:bg-secondary transition-colors">+ Đặt món</a>
+            </footer>
+          </article>
+
+          <!-- Dish 6: Château Margaux 2015 -->
+          <article data-category="ruou" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm overflow-hidden flex flex-col justify-between h-full hover:border-primary transition-colors duration-state-change">
+            <div>
+              <div class="relative overflow-hidden">
+                <img src="../assets/images/ruuvang.jpg" alt="Château Margaux 2015" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="5cf48f871ccda86d===../../images/dish_wine_margaux.jpg">
+                <span class="absolute top-3 left-3 bg-surface-dim/90 border border-primary text-primary px-2.5 py-1 rounded-sm text-label-sm uppercase tracking-wider">GRAND CRU</span>
+              </div>
+              <div class="p-gutter-lg flex flex-col gap-gutter-xs">
+                <h3 class="font-headline text-title-lg text-on-surface">Château Margaux 2015</h3>
+                <div class="flex items-center gap-gutter-sm text-body-md">
+                  <span class="text-primary" aria-label="5 trên 5 sao">★★★★★</span>
+                  <span class="font-mono text-on-surface tabular-nums">5.0</span>
+                  <span class="text-on-surface-variant tabular-nums">(37)</span>
+                </div>
+                <p class="font-body text-body-md text-on-surface-variant">Vang đỏ Bordeaux Premier Grand Cru Classé 2015, hương lý chua đen &amp; gỗ sồi.</p>
+                <p class="font-mono text-title-lg text-primary tabular-nums pt-gutter-xs">8.900.000đ</p>
+              </div>
+            </div>
+            <footer class="px-gutter-lg pb-gutter-lg pt-gutter-sm border-t border-outline-variant flex items-center justify-between gap-gutter-sm">
+              <a href="#lien-he" class="text-label-lg uppercase text-on-surface-variant hover:text-primary transition-colors">Đánh giá (37)</a>
+              <a href="#dat-ban" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm text-label-lg uppercase hover:bg-secondary transition-colors">+ Đặt món</a>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION 04: 4 ROOM TIERS (STANDARD -> PRESIDENTIAL VVIP) -->
+      <section id="hang-phong" class="bg-surface-container-low border-y border-primary/25 py-section">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary tracking-widest">04 / Hệ thống hạng phòng (Từ thường đến VVIP)</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                Không Gian Riêng Tư &amp; Tiệc Thượng Lưu
+              </h2>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+              Lựa chọn vị trí sảnh ấm cúng hoặc phòng suite cách âm tuyệt đối với quản gia phục vụ riêng.
+            </p>
+          </div>
+
+          <!-- 4 Room Tier Cards -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch mb-gutter-xl">
+            <!-- Tier 1: Standard -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Hạng 01</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">TIÊU CHUẨN</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary">(Standard)</p>
+                <div class="border-t border-outline-variant pt-gutter-md mt-gutter-xs flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">group</span>
+                    <span data-design-text-token="body-md">1–4 khách</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">restaurant</span>
+                    <span data-design-text-token="body-md">Sảnh chính ánh nến ấm cúng</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <div class="flex items-baseline justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Đặt bàn</span>
+                  <span data-design-text-token="title-lg" class="font-headline text-title-lg text-primary">Miễn phí</span>
+                </div>
+                <a href="#dat-ban" class="block text-center w-full border border-primary text-primary py-2.5 rounded-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Chọn</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Tier 2: Deluxe -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Hạng 02</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">DELUXE</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary">(Ban công view đẹp)</p>
+                <div class="border-t border-outline-variant pt-gutter-md mt-gutter-xs flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">group</span>
+                    <span data-design-text-token="body-md">2–6 khách</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">balcony</span>
+                    <span data-design-text-token="body-md">Gần cửa kính &amp; ban công toàn cảnh</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <div class="flex items-baseline justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Cọc trừ hóa đơn</span>
+                  <span data-design-text-token="title-lg" class="font-mono text-title-lg text-primary tabular-nums">500.000đ</span>
+                </div>
+                <a href="#dat-ban" class="block text-center w-full border border-primary text-primary py-2.5 rounded-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Chọn</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Tier 3: VIP -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg hover:border-primary transition-colors duration-state-change">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Hạng 03</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">VIP</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary">(Private Suite)</p>
+                <div class="border-t border-outline-variant pt-gutter-md mt-gutter-xs flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">group</span>
+                    <span data-design-text-token="body-md">6–12 khách</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">shield_lock</span>
+                    <span data-design-text-token="body-md">Phòng kín cách âm &amp; phục vụ riêng</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <div class="flex items-baseline justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Phí phòng</span>
+                  <span data-design-text-token="title-lg" class="font-mono text-title-lg text-primary tabular-nums">2.500.000đ</span>
+                </div>
+                <a href="#dat-ban" class="block text-center w-full border border-primary text-primary py-2.5 rounded-sm uppercase tracking-widest hover:bg-primary hover:text-on-primary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Chọn</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- Tier 4: Presidential VVIP -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-primary rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary">Hạng VVIP</span>
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">PRESIDENTIAL</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-primary">(Tiệc thượng lưu)</p>
+                <div class="border-t border-outline-variant pt-gutter-md mt-gutter-xs flex flex-col gap-gutter-sm text-body-md text-on-surface-variant">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">group</span>
+                    <span data-design-text-token="body-md">12–25 khách</span>
+                  </div>
+                  <div class="flex items-center gap-gutter-sm">
+                    <span class="material-symbols-outlined text-primary text-body-lg" aria-hidden="true">wine_bar</span>
+                    <span data-design-text-token="body-md">Quầy rượu riêng &amp; trang trí sự kiện</span>
+                  </div>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-md pt-gutter-md border-t border-outline-variant">
+                <div class="flex items-baseline justify-between">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Phí phòng</span>
+                  <span data-design-text-token="title-lg" class="font-mono text-title-lg text-primary tabular-nums">6.000.000đ</span>
+                </div>
+                <a href="#dat-ban" class="block text-center w-full bg-primary text-on-primary py-2.5 rounded-sm uppercase tracking-widest hover:bg-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Chọn</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Room Suite Showcase + Amenities Comparison Table -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <div class="lg:col-span-5 border border-outline-variant rounded-sm overflow-hidden bg-surface-container">
+              <img src="../assets/images/phong an.jpg" alt="Không gian phòng tiệc Presidential VVIP" class="w-full h-full min-h-[240px] object-cover" data-stitch-original-src="98344f6b4214cb2d===../../images/room_presidential.jpg">
+            </div>
+            <div class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-sm p-gutter-lg overflow-x-auto">
+              <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface mb-gutter-md">Bảng so sánh tiện ích từng hạng phòng</h3>
+              <table class="w-full text-left border-collapse">
+                <thead>
+                  <tr class="border-b border-outline-variant text-label-sm uppercase text-primary">
+                    <th class="py-3 pr-4">Hạng phòng</th>
+                    <th class="py-3 pr-4">Sức chứa</th>
+                    <th class="py-3 pr-4">Đặc quyền không gian</th>
+                    <th class="py-3 text-right">Chi phí</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-outline-variant text-body-md text-on-surface-variant">
+                  <tr>
+                    <td class="py-3 pr-4 text-on-surface font-semibold">Standard</td>
+                    <td class="py-3 pr-4 tabular-nums">1–4 khách</td>
+                    <td class="py-3 pr-4">Sảnh chính ánh nến</td>
+                    <td class="py-3 text-right font-mono text-primary">Miễn phí</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 text-on-surface font-semibold">Deluxe</td>
+                    <td class="py-3 pr-4 tabular-nums">2–6 khách</td>
+                    <td class="py-3 pr-4">Cửa kính &amp; ban công view đẹp</td>
+                    <td class="py-3 text-right font-mono text-primary tabular-nums">500.000đ</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 text-on-surface font-semibold">VIP Suite</td>
+                    <td class="py-3 pr-4 tabular-nums">6–12 khách</td>
+                    <td class="py-3 pr-4">Cách âm, quản gia phục vụ riêng</td>
+                    <td class="py-3 text-right font-mono text-primary tabular-nums">2.500.000đ</td>
+                  </tr>
+                  <tr>
+                    <td class="py-3 pr-4 text-on-surface font-semibold">Presidential</td>
+                    <td class="py-3 pr-4 tabular-nums">12–25 khách</td>
+                    <td class="py-3 pr-4">Quầy rượu riêng, trang trí sự kiện</td>
+                    <td class="py-3 text-right font-mono text-primary tabular-nums">6.000.000đ</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 05: ONLINE RESERVATION (2 TABS: ĐẶT BÀN / ĐẶT PHÒNG) -->
+      <section id="dat-ban" class="max-w-5xl mx-auto px-page-margin md:px-gutter-xl py-section">
+        <div class="flex flex-col gap-gutter-xs mb-gutter-xl text-center">
+          <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary tracking-widest">05 / Đặt bàn &amp; đặt phòng trực tuyến</span>
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+            Giữ Chỗ Trải Nghiệm Riêng Tư
+          </h2>
+        </div>
+
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg md:p-gutter-xl">
+          <input type="radio" name="booking-mode" id="mode-dat-ban" class="sr-only" checked>
+          <input type="radio" name="booking-mode" id="mode-dat-phong" class="sr-only">
+
+          <!-- Pure CSS Mode Tabs -->
+          <div role="tablist" aria-label="Chế độ đặt chỗ" class="booking-tablist flex items-center justify-center gap-gutter-xl border-b border-outline-variant mb-gutter-lg">
+            <label for="mode-dat-ban" class="cursor-pointer pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest flex items-center gap-gutter-sm transition-colors duration-state-change">
+              <span class="tab-dot w-2 h-2 rounded-full border border-on-surface-variant inline-block"></span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Đặt bàn</span>
+            </label>
+            <label for="mode-dat-phong" class="cursor-pointer pb-3 border-b-2 border-transparent text-on-surface-variant hover:text-on-surface uppercase tracking-widest flex items-center gap-gutter-sm transition-colors duration-state-change">
+              <span class="tab-dot w-2 h-2 rounded-full border border-on-surface-variant inline-block"></span>
+              <span data-design-text-token="label-lg" class="font-body text-label-lg">Đặt phòng</span>
+            </label>
+          </div>
+
+          <!-- Tab 1 Panel: Đặt bàn -->
+          <div role="tabpanel" id="panel-dat-ban">
+            <form id="form-dat-ban" action="#dat-ban" method="get" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Họ và tên</span>
+                <input type="text" required placeholder="Nguyễn Minh Quân" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Số điện thoại</span>
+                <input type="tel" required placeholder="0909 123 456" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Ngày</span>
+                  <input type="date" required value="2026-12-31" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Giờ</span>
+                  <select class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                    <option value="18:00">18:00</option>
+                    <option value="19:00" selected>19:00</option>
+                    <option value="20:00">20:00</option>
+                    <option value="21:00">21:00</option>
+                  </select>
+                </label>
+              </div>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Số khách</span>
+                  <select class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                    <option value="2 người">2 người</option>
+                    <option value="4 người" selected>4 người</option>
+                    <option value="6 người">6 người</option>
+                  </select>
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Vị trí</span>
+                  <select id="select-table-location" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                    <option value="Sảnh chính (Standard)">Sảnh chính (Miễn phí)</option>
+                    <option value="Ban công view đẹp">Ban công view đẹp</option>
+                  </select>
+                </label>
+              </div>
+              <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Ghi chú đặc biệt</span>
+                <input type="text" placeholder="Sinh nhật / Kỷ niệm / Yêu cầu dị ứng thực phẩm..." class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <div class="md:col-span-2 pt-gutter-sm flex justify-center">
+                <button type="submit" class="bg-primary text-on-primary px-gutter-xl py-3.5 rounded-sm uppercase tracking-widest hover:bg-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Xác nhận đặt chỗ ngay</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Tab 2 Panel: Đặt phòng -->
+          <div role="tabpanel" id="panel-dat-phong">
+            <form id="form-dat-phong" action="#dat-ban" method="get" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-md">
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Họ và tên</span>
+                <input type="text" required placeholder="Trần Thu Hà" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Số điện thoại</span>
+                <input type="tel" required placeholder="0908 888 999" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <div class="grid grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Ngày</span>
+                  <input type="date" required value="2026-12-31" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Giờ</span>
+                  <select class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                    <option value="18:30">18:30</option>
+                    <option value="19:30" selected>19:30</option>
+                    <option value="20:30">20:30</option>
+                  </select>
+                </label>
+              </div>
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Chọn hạng phòng</span>
+                <select id="select-room-tier" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <option value="deluxe">Deluxe (Ban công — 2–6 khách · 500.000đ)</option>
+                  <option value="vip" selected>VIP (Private Suite — 6–12 khách · 2.500.000đ)</option>
+                  <option value="presidential">Presidential (VVIP — 12–25 khách · 6.000.000đ)</option>
+                </select>
+              </label>
+
+              <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Yêu cầu trang trí / Thực đơn tiệc</span>
+                <input type="text" placeholder="Hoa tươi bàn tiệc, rượu vang đón khách, thực đơn riêng..." class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-3 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <div class="md:col-span-2 pt-gutter-sm flex justify-center">
+                <button type="submit" class="bg-primary text-on-primary px-gutter-xl py-3.5 rounded-sm uppercase tracking-widest hover:bg-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Xác nhận đặt phòng ngay</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Concierge Guarantee Strip -->
+          <div class="mt-gutter-lg bg-surface border border-primary/25 rounded-sm p-gutter-md flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">verified</span>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                Quản gia Zinzu liên hệ xác nhận trong 10 phút · Hỗ trợ Valet Parking miễn phí.
+              </p>
+            </div>
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-primary shrink-0">028 3822 8888</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 06: GUEST REVIEWS & DARK MODE CONTACT / MAP -->
+      <section id="lien-he" class="bg-surface-container-low border-t border-primary/25 py-section">
+        <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl flex flex-col gap-section">
+          <!-- Guest Reviews -->
+          <div>
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-primary tracking-widest">06 / Đánh giá của thực khách</span>
+                <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">
+                  Trải Nghiệm Được Ghi Nhận
+                </h2>
+              </div>
+              <div class="flex items-center gap-gutter-sm bg-surface-container border border-outline-variant px-gutter-md py-2 rounded-sm">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Điểm TB:</span>
+                <span data-design-text-token="title-lg" class="font-mono text-title-lg text-primary tabular-nums">4.9 / 5</span>
+                <span class="text-primary tracking-tight" aria-label="5 sao">★★★★★</span>
+              </div>
+            </div>
+
+            <div id="guest-reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch mb-gutter-xl">
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="text-primary text-body-md">★★★★★</span>
+                    <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Thăn bò Wagyu A5</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                    &#34;Bò mềm tan, không gian ánh nến cực kỳ đẳng cấp. Xứng đáng là điểm hẹn kỷ niệm đáng nhớ nhất.&#34;
+                  </p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">— Minh Quân</span>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="text-primary text-body-md">★★★★★</span>
+                    <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Phòng VIP</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                    &#34;Phòng riêng cực kỳ sang và cách âm tốt. Quản gia am hiểu rượu vang và phục vụ rất tinh tế.&#34;
+                  </p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">— Thu Hà</span>
+              </article>
+
+              <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-sm">
+                  <div class="flex items-center justify-between gap-gutter-sm">
+                    <span class="text-primary text-body-md">★★★★★</span>
+                    <span data-design-text-token="label-sm" class="font-body text-label-sm text-on-surface-variant">Dịch vụ 5 sao</span>
+                  </div>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                    &#34;Phục vụ 5 sao chuẩn mực! Từ tôm hùm sốt Truffle đến tráng miệng lá vàng đều hoàn hảo.&#34;
+                  </p>
+                </div>
+                <span data-design-text-token="label-lg" class="font-body text-label-lg text-primary">— David N.</span>
+              </article>
+            </div>
+
+            <!-- Leave a General Review Inline Box -->
+            <form id="form-general-review" class="bg-surface-container border border-outline-variant rounded-sm p-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-md items-end">
+              <label class="md:col-span-3 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Tên thực khách</span>
+                <input id="general-review-name" type="text" required placeholder="Tên của quý khách" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <label class="md:col-span-2 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Đánh giá</span>
+                <select id="general-review-stars" class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-2.5 text-body-md text-primary focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+                  <option value="5">★★★★★ (5.0)</option>
+                  <option value="4">★★★★☆ (4.0)</option>
+                  <option value="3">★★★☆☆ (3.0)</option>
+                </select>
+              </label>
+              <label class="md:col-span-5 flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-body text-label-sm uppercase text-on-surface-variant">Nhận xét trải nghiệm</span>
+                <input id="general-review-text" type="text" required placeholder="Chia sẻ cảm nhận về món ăn hoặc không gian..." class="w-full bg-surface border border-outline-variant rounded-sm px-gutter-md py-2.5 text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary focus:outline-none">
+              </label>
+              <div class="md:col-span-2">
+                <button type="submit" class="w-full bg-primary text-on-primary py-2.5 px-gutter-md rounded-sm uppercase tracking-wider hover:bg-secondary transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg" class="font-body text-label-lg">Gửi nhận xét</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Contact & Dark Mode Map -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+            <div class="lg:col-span-5 bg-surface-container border border-outline-variant rounded-sm p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-md">
+                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Thông Tin Liên Hệ</h3>
+                <div class="flex items-start gap-gutter-sm text-body-md text-on-surface-variant">
+                  <span class="material-symbols-outlined text-primary mt-0.5" aria-hidden="true">location_on</span>
+                  <span>Số 99 Nguyễn Huệ, Phường Thuận Hoá, TP Huế</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-body-md text-on-surface-variant">
+                  <span class="material-symbols-outlined text-primary" aria-hidden="true">call</span>
+                  <span class="font-mono text-on-surface tabular-nums">028 3822 8888</span>
+                </div>
+                <div class="flex items-center gap-gutter-sm text-body-md text-on-surface-variant">
+                  <span class="material-symbols-outlined text-primary" aria-hidden="true">schedule</span>
+                  <span>17:30 – 23:30 (Thứ Hai – Chủ Nhật)</span>
+                </div>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant border-t border-outline-variant pt-gutter-md">
+                Hỗ trợ đỗ xe Valet Parking miễn phí tại sảnh chính từ 17:00.
+              </p>
+            </div>
+
+            <!-- Dark Mode Architectural Map -->
+            <div class="lg:col-span-7 bg-surface-container border border-outline-variant rounded-sm overflow-hidden relative min-h-[240px] flex items-center justify-center">
+              <svg viewBox="0 0 800 320" class="w-full h-full object-cover" aria-label="Bản đồ Dark Mode vị trí nhà hàng tại Quận 1">
+                <rect width="800" height="320" fill="#131313"></rect>
+                <!-- Stylized street grid -->
+                <path d="M0 80 H800 M0 160 H800 M0 240 H800 M160 0 V320 M360 0 V320 M560 0 V320" stroke="#222222" stroke-width="2"></path>
+                <path d="M80 0 L480 320 M360 0 L680 320" stroke="#343027" stroke-width="3"></path>
+                <!-- River accent -->
+                <path d="M680 0 C710 110, 690 210, 740 320" stroke="#3C2F00" stroke-width="28" fill="none"></path>
+                <!-- District labels -->
+                <text x="180" y="145" fill="#7C766B" font-size="12" font-family="Raleway, sans-serif">Đ. LÊ LỢI</text>
+                <text x="380" y="70" fill="#7C766B" font-size="12" font-family="Raleway, sans-serif">Đ. HÀ NỘI</text>
+                <!-- Restaurant Pin -->
+                <circle cx="360" cy="160" r="24" fill="#3C2F00" opacity="0.7"></circle>
+                <circle cx="360" cy="160" r="8" fill="#D4AF37"></circle>
+                <rect x="378" y="140" width="168" height="38" rx="2" fill="#171717" stroke="#D4AF37" stroke-width="1"></rect>
+                <text x="390" y="163" fill="#F8F0E2" font-size="12" font-weight="600" font-family="Raleway, sans-serif">Zinzu</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- FOOTER (#080808) -->
+    <footer class="bg-surface-dim border-t border-outline-variant py-section">
+      <div class="max-w-7xl mx-auto px-page-margin md:px-gutter-xl">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-xl pb-gutter-xl border-b border-outline-variant">
+          <!-- Column 1: Logo & Philosophy -->
+          <div class="flex flex-col gap-gutter-md">
+            <img src="../assets/images/logo-nhahang.webp" alt="Logo 5 sao L&#39;Étoile Noire" class="h-14 w-14 object-contain logo-gold-filter" data-stitch-original-src="247ed9575bcbc797===../../uploads/image-a56a95.png">
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Triết lý ẩm thực vị nguyên bản, kết hợp kỹ thuật Pháp cổ điển và nguyên liệu tuyển chọn toàn cầu.
+            </p>
+            <div class="flex items-center gap-gutter-sm">
+              <a href="#lien-he" class="border border-outline-variant px-3 py-1.5 rounded-sm text-label-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">FB</a>
+              <a href="#lien-he" class="border border-outline-variant px-3 py-1.5 rounded-sm text-label-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">IG</a>
+              <a href="#lien-he" class="border border-outline-variant px-3 py-1.5 rounded-sm text-label-sm text-on-surface-variant hover:border-primary hover:text-primary transition-colors">TA</a>
+            </div>
+          </div>
+
+          <!-- Column 2: Navigation -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-body text-label-lg uppercase text-primary mb-gutter-xs">Điều hướng</h4>
+            <a href="#gioi-thieu" class="text-body-md text-on-surface-variant hover:text-primary transition-colors">Giới thiệu</a>
+            <a href="#thuc-don" class="text-body-md text-on-surface-variant hover:text-primary transition-colors">Thực đơn</a>
+            <a href="#hang-phong" class="text-body-md text-on-surface-variant hover:text-primary transition-colors">Hạng phòng</a>
+            <a href="#dat-ban" class="text-body-md text-on-surface-variant hover:text-primary transition-colors">Đặt bàn &amp; Đặt phòng</a>
+          </div>
+
+          <!-- Column 3: Contact -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-body text-label-lg uppercase text-primary mb-gutter-xs">Liên hệ</h4>
+            <p class="text-body-md text-on-surface-variant">99 Nguyễn Huệ, Thuận Hoá, TP Huế</p>
+            <p class="text-body-md font-mono text-on-surface tabular-nums">028 3822 8888</p>
+            <p class="text-body-md text-on-surface-variant">17:30 – 23:30 hằng ngày</p>
+          </div>
+
+          <!-- Column 4: Newsletter -->
+          <div class="flex flex-col gap-gutter-sm">
+            <h4 data-design-text-token="label-lg" class="font-body text-label-lg uppercase text-primary mb-gutter-xs">Bản tin ưu đãi</h4>
+            <p class="text-body-md text-on-surface-variant">Nhận thư mời thực đơn theo mùa và đặc quyền phòng VIP.</p>
+            <form id="form-newsletter" class="flex items-stretch gap-gutter-xs mt-gutter-xs">
+              <input type="email" required placeholder="Email của quý khách..." aria-label="Email nhận bản tin" class="w-full bg-surface border border-outline-variant rounded-sm px-3 py-2 text-body-md text-on-surface placeholder:text-on-surface-variant/50 focus:border-primary focus:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+              <button type="submit" class="bg-primary text-on-primary px-gutter-md py-2 rounded-sm uppercase text-label-sm hover:bg-secondary transition-colors shrink-0">
+                Gửi →
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <p class="pt-gutter-lg text-center text-body-md text-on-surface-variant">
+          © 2026 L&#39;Étoile Noire. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
